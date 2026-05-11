@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762665594516",
+    "project_id": "complaintapp-dccf2",
+    "storage_bucket": "complaintapp-dccf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762665594516:android:5db3c601f5e65e9c148e81",
+        "android_client_info": {
+          "package_name": "com.example.complaintapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd2ceBXmMbWFsj96yhGRIgwnZ4_h40EJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

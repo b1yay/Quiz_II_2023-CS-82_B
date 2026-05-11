@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Complaint App</string>
+    <string name="student_name_hint">Student Name</string>
+    <string name="roll_number_hint">Roll Number</string>
+    <string name="complaint_title_hint">Complaint Title</string>
+    <string name="complaint_description_hint">Complaint Description</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    <string name="complaint_category">Complaint Category</string>
+    <string name="priority_level">Priority Level</string>
+    <string name="empty_list">No complaints found</string>
+    <string name="complaint_details">Complaint Details</string>
+    <string name="status">Status: </string>
+    <string name="date">Date: </string>
+</resources>
